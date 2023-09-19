@@ -54,12 +54,12 @@ d : real
 contador.iteraciones : entero
 lim.max : real
 inicio 
- p = 0.0001
-  x0 = n/2
-   lim.max = 100
-    contador.iteraciones = 0
-   calcular (x1 = (x0 + a / x0) / 2)
-            (d = (x1 - x0)
+ p : = 0.0001
+  x0 : = n/2
+   lim.max : = 100
+    contador.iteraciones : = 0
+   calcular: (x1 = (x0 + a / x0) / 2)
+              (d = (x1 - x0)
   mientras (d < p) hacer 
    si modulo (d<p) entonces 
 	fin mientras
