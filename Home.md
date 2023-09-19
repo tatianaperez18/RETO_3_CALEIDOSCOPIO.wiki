@@ -81,7 +81,7 @@ graph TD;
  C[p = 0.0001] --> W[x'contador.iteraciones' = n/2];
  W --> D[lim.max = 100];
  D --> E
- E[contador.iteraciones = 0] --> F[x1 = 'x0 + a / x0'/ 2];
+ E[contador.iteraciones = 0] --> F[x'contador.iteraciones + 1' = '' x''contador.iteraciones'' + a '/ x''contador.irtraciones'' '/ 2];
  F --> G;
  G[d = x1 - x0] --> H{d menor a p?};
  H -- SI --> I;
