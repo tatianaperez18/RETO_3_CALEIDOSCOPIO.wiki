@@ -78,7 +78,7 @@ fin
 graph TD;
  A(inicio) --> B[numero n];
  B --> C;
- C[p = 0.0001] --> W[x0 = n/2];
+ C[p = 0.0001] --> W[x'contador.iteraciones' = n/2];
  W --> D[lim.max = 100];
  D --> E
  E[contador.iteraciones = 0] --> F[x1 = 'x0 + a / x0'/ 2];
