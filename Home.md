@@ -7,17 +7,17 @@
  [variables]
 n : entero
 i : entero
-x : lista vacia numeros primos
+x : lista vacía números primos
 inicio
- i := (2, n-1) 
+ i := 2 
   Mientras (i > n) hacer
     Si modulo (i % n) == 0 entonces
       eliminar
     sino
-      enviar a la lista "x" de numeros primos
+      enviar a la lista "x" de números primos
   Mientras (i = n) hacer 
       si modulo (i = n) entonces 
-       enviar a la lista "x" de numeros primos
+       enviar a la lista "x" de números primos
     i := i + 1
   Fin mientras
 fin
@@ -43,32 +43,32 @@ graph TD;
  l --> M([FIN]);
 ```
 ### ALGORITMO PARA HALLAR RAICES CUADRADAS
-* pseudocódigo lo hice mediante metodo de heron
+* pseudocódigo lo hice mediante método de Herón
  
 ```pseudocode
  [variables]
 n : entero
 p : real
-x(contador_iteraciones) : real
+x(contador.iteraciones) : real
 d : real
-contador_iteraciones : entero
-lim_max : real
+contador.iteraciones : entero
+lim.max : real
 inicio 
-p = 0.0001
-x0 = n/2
-lim_max = 100
-contador_iteraciones = 0
-  mientras (d < p) entonces
-       calcular (x1 = (x0 + a / x0) / 2)
-		(d = (x1 - x0) 
+ p = 0.0001
+  x0 = n/2
+   lim.max = 100
+    contador.iteraciones = 0
+   calcular (x1 = (x0 + a / x0) / 2)
+            (d = (x1 - x0)
+  mientras (d < p) hacer 
    si modulo (d<p) entonces 
 	fin mientras
    sino 
-	x(contador_iteraciones) : x(contador_iteraciones + 1)
-   si modulo (contador de iteraciones <= lim_max) entonces 
+	x(contador.iteraciones) : x(contador.iteraciones + 1)
+   si modulo (contador.iteraciones <= lim.max) entonces 
 	escribir (error)
    sino
-	x0 : x(contador iteraciones + 1)
+	x(contador.iteraciones) : x(contador iteraciones + 1)
   Fin mientras
 fin
 ```
