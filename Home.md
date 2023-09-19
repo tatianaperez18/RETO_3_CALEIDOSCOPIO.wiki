@@ -37,7 +37,7 @@ graph TD;
  H[guardar en X] --> I;
  I[i=i+1] --> J{i mayor a n?};
  J -- Si --> F;
- j -- No --> k;
+ J -- No --> k;
  k{i = n?} -- SI --> l[guardar en X];
  k -- NO --> M;
  l --> M([FIN]);
