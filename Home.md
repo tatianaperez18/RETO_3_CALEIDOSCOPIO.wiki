@@ -59,7 +59,7 @@ inicio
    lim.max : = 100
     contador.iteraciones : = 0
    calcular: (x'contador.iteraciones + 1' = ( x'contador.iteraciones' + a )/ x''contador.irtraciones'' )/ 2)
-              (d = (x1 - x0)
+              (d = (x'contador.iteraciones + 1' - x'contador.iteraciones')
   mientras (d < p) hacer 
    si modulo (d<p) entonces 
 	fin mientras
